@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>A-level revision sign in</title>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121416);--ink:light-dark(#16181b,#eceef0);--soft:light-dark(#5b6168,#a4abb3);--line:light-dark(#d5d8dc,#2f343a);--red:#1f4e8c}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Lexend,system-ui,sans-serif;display:grid;grid-template-rows:auto 1fr}
+header{background:var(--red);color:#fff;padding:clamp(28px,5vw,56px) max(5vw,16px)}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0 0 8px}
+header p{margin:0;color:#fde8e9;max-width:60ch}
+main{padding:32px max(5vw,16px)}
+form{max-width:380px;display:grid;gap:14px}
+label{font-weight:600;font-size:15px}
+input{font:inherit;font-size:16px;width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);margin-top:4px}
+button{font:inherit;font-weight:600;background:var(--red);color:#fff;border:0;border-radius:10px;padding:12px;min-height:48px;cursor:pointer}
+input:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+#err{color:var(--red);font-weight:600;min-height:1.5em;margin:0}
+</style>
+</head>
+<body>
+<header>
+<h1>A-level Christmas revision plan</h1>
+<p>AQA Maths, Physics and Chemistry: timetable, revision slides and past papers. Sign in to open your plan.</p>
+</header>
+<main>
+<form id="f" autocomplete="on">
+<label for="u">Username<input id="u" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" required></label>
+<label for="p">Password<input id="p" name="password" type="password" autocomplete="current-password" required></label>
+<button type="submit" id="go">Sign in</button>
+<p id="err" role="alert"></p>
+</form>
+</main>
+<script>
+{
+const f=document.getElementById('f'),err=document.getElementById('err'),go=document.getElementById('go');
+f.addEventListener('submit',async e=>{
+ e.preventDefault();err.textContent='';go.disabled=true;go.textContent='Checking…';
+ try{
+  const u=document.getElementById('u').value.trim().toLowerCase(),p=document.getElementById('p').value;
+  const buf=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(u+':'+p));
+  const h=[...new Uint8Array(buf)].map(b=>b.toString(16).padStart(2,'0')).join('');
+  const r=await fetch(h+'.html',{method:'HEAD',cache:'no-store'});
+  if(!r.ok)throw 0;
+  try{sessionStorage.setItem('alevel-auth',h)}catch(x){}
+  location.href=h+'.html';
+ }catch(x){err.textContent='Username or password is not right. Try again.';go.disabled=false;go.textContent='Sign in'}
+});
+}
+</script>
+</body>
+</html>

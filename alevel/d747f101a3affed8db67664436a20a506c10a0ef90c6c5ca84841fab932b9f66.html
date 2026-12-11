@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<script>try{if(sessionStorage.getItem("alevel-auth")!=="d747f101a3affed8db67664436a20a506c10a0ef90c6c5ca84841fab932b9f66")location.replace("./")}catch(e){location.replace("./")}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A-level Christmas revision plan</title>
+<meta name="claude:search" content="An A-level revision planner for the Christmas holidays and January, for AQA Maths, Physics and Chemistry. Tick off timetabled sessions, flick through quick-revision slides with self-test questions, and open links to AQA past papers and free revision sites. A study timetable, revision hub and flashcard deck in one page.">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121416);--ink:light-dark(#16181b,#eceef0);--soft:light-dark(#5b6168,#a4abb3);--line:light-dark(#e3e5e8,#2a2e33);--card:light-dark(#f6f7f8,#1b1e21);--hd:#1f4e8c;--acc:#c81e2a;
+--ma:#1d4ed8;--ph:#6d28d9;--ch:#c2410c;--pp:#c81e2a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Lexend,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.05;margin:0 0 10px;font-weight:700}
+h2{font-size:clamp(26px,3.4vw,36px);line-height:1.1;margin:0 0 8px}
+h3{margin:0 0 6px;font-size:18px}
+p{margin:0 0 10px;max-width:70ch}
+a{color:inherit}
+header.band{background:var(--hd);color:#fff;padding-bottom:28px}
+header p{color:#e3ecf8}
+.meta{display:flex;flex-wrap:wrap;gap:8px 20px;margin:14px 0 18px;font-size:15px}
+.meta b{display:block;font-size:13px;font-weight:400;opacity:.85}
+.prog{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.bar{flex:1 1 220px;height:14px;background:rgba(255,255,255,.25);border-radius:8px;overflow:hidden}
+.bar i{display:block;height:100%;background:#fff;width:0;transition:width .3s}
+nav.scroll{display:flex;gap:8px;margin-top:20px;overflow-x:auto;padding-bottom:4px}
+nav a{flex:none;text-decoration:none;background:rgba(255,255,255,.15);padding:10px 14px;border-radius:999px;font-size:15px}
+nav a:hover,nav a:focus-visible{background:rgba(255,255,255,.3)}
+.chip{display:inline-block;font-size:13px;font-weight:600;color:#fff;padding:2px 9px;border-radius:999px;white-space:nowrap}
+.days{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:14px;margin-top:18px}
+.day{background:var(--card);border-radius:14px;padding:14px 14px 10px;border:1px solid var(--line)}
+.day.off{opacity:.75}
+.day.now{outline:3px solid var(--acc)}
+.day h3{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.day h3 small{font-weight:400;color:var(--soft);font-size:13px}
+.s{display:grid;grid-template-columns:28px minmax(0,1fr);gap:4px 10px;padding:9px 0;border-top:1px solid var(--line)}
+.s input{width:22px;height:22px;margin:3px 0 0;accent-color:var(--hd)}
+.s label{cursor:pointer}
+.s .t{font-size:13px;color:var(--soft)}
+.s.done label{text-decoration:line-through;opacity:.6}
+.s button{grid-column:2;justify-self:start}
+.habit{margin-top:14px;background:var(--card);border-radius:14px;padding:14px;border:1px solid var(--line)}
+.steps{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 0;padding:0;list-style:none}
+.steps li{flex:1 1 180px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
+.steps b{display:block;font-size:22px;color:var(--acc)}
+button{font:inherit;font-size:15px;border-radius:10px;padding:8px 14px;min-height:40px;cursor:pointer;background:var(--card);color:var(--ink);border:1px solid var(--line)}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.link{background:none;border:0;padding:4px 0;min-height:0;color:var(--hd);text-decoration:underline;font-size:14px}
+:root:not([data-theme=light]) .link{color:light-dark(#1f4e8c,#8fb4e8)}
+table{border-collapse:collapse;width:100%;margin-top:14px}
+th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:14px;color:var(--soft);font-weight:600}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+.tabs button[aria-selected=true]{background:var(--c);color:#fff;border-color:var(--c)}
+.deck{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;scroll-behavior:smooth;padding-bottom:8px}
+.slide{flex:0 0 100%;scroll-snap-align:start;border-radius:18px;background:var(--c);color:#fff;padding:clamp(18px,3vw,36px);min-height:340px;display:flex;flex-direction:column}
+.slide h3{font-size:clamp(22px,3vw,30px);line-height:1.1;margin-bottom:12px}
+.slide ul{margin:0 0 14px;padding-left:20px;max-width:70ch}
+.slide li{margin-bottom:6px}
+.slide .n{font-size:13px;opacity:.85;margin-bottom:6px}
+.q{margin-top:auto;background:rgba(255,255,255,.14);border-radius:12px;padding:14px}
+.q button{background:#fff;color:#16181b;border:0;margin-top:8px}
+.q .a{margin-top:10px;font-weight:600}
+.ctrl{display:flex;gap:10px;align-items:center;margin-top:10px;flex-wrap:wrap}
+.ctrl span{color:var(--soft);font-size:14px}
+.res{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:14px;margin-top:16px}
+.res div{background:var(--card);border-radius:14px;padding:16px;border:1px solid var(--line);border-top:6px solid var(--c)}
+.res ul{margin:8px 0 0;padding-left:18px}
+.res li{margin-bottom:6px}
+.res small{color:var(--soft);display:block}
+.note{font-size:14px;color:var(--soft)}
+section:nth-of-type(even){background:var(--card)}
+section:nth-of-type(even) .day,section:nth-of-type(even) .res div,section:nth-of-type(even) .steps li{background:var(--bg)}
+footer{font-size:14px;color:var(--soft)}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--soft);font-size:13px}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band"><div class="wrap">
+<h1>A-level Christmas revision plan</h1>
+<p>AQA · Maths, Physics and Chemistry. Tick each session as you finish it — your ticks stay saved on this device.</p>
+<div class="meta">
+<div><b>Holiday plan</b>Sat 19 Dec – Sun 3 Jan</div>
+<div><b>Back to school</b>Mon 4 Jan 2027</div>
+<div><b>Session length</b>60 min + 15 min break</div>
+<div><b>Days off</b>25, 26 Dec and 1 Jan</div>
+</div>
+<div class="prog"><div class="bar"><i id="pbar"></i></div><span id="ptxt">0 sessions done</span></div>
+<nav class="scroll" aria-label="Sections"><a href="#timetable">Timetable</a><a href="#january">January routine</a><a href="#slides">Revision slides</a><a href="#resources">Past papers and resources</a><a href="#method">How to revise</a><a href="./" id="out">Sign out</a></nav>
+</div></header>
+
+<section class="band" id="timetable"><div class="wrap">
+<h2>Holiday timetable</h2>
+<p>Three one-hour sessions a day at 9:30, 11:15 and 14:00, with half days on Christmas Eve and New Year's Eve. It covers the full A-level course; if you are in Year 12, skip the Year 2 topics (marked on the slides) and spend the time on your Year 1 fix list.</p>
+<div class="habit"><h3>Every study day: 30-minute habit</h3>
+<p style="margin:0">15 min of mixed Maths questions (a different topic each day), then 15 min on one Physics or Chemistry required practical: method, risks, sources of error and how to improve it.</p></div>
+<div class="days" id="days"></div>
+</div></section>
+
+<section class="band" id="january"><div class="wrap">
+<h2>January routine, once school starts</h2>
+<p>About 2 hours after school, plus a timed paper at the weekend. If your school runs January mocks, swap in the subject of the next mock.</p>
+<table class="stack"><thead><tr><th>Day</th><th>Session 1 (60 min)</th><th>Session 2 (60 min)</th><th>Quick habit</th></tr></thead>
+<tbody id="jan"></tbody></table>
+</div></section>
+
+<section class="band" id="slides"><div class="wrap">
+<h2>Quick-revision slides</h2>
+<p>Eight key slides per subject with a self-test question on each. Use the arrows or your left/right keys. Work the answer out on paper before you press “Show answer”.</p>
+<div class="tabs" id="tabs" role="tablist"></div>
+<div class="deck" id="deck" tabindex="0" aria-label="Slides"></div>
+<div class="ctrl"><button id="prev">← Previous</button><button id="next">Next →</button><span id="pos"></span></div>
+</div></section>
+
+<section class="band" id="resources"><div class="wrap">
+<h2>Past papers and free resources</h2>
+<p>All AQA past papers and mark schemes are on one search page: <a href="https://www.aqa.org.uk/find-past-papers-and-mark-schemes">aqa.org.uk – find past papers and mark schemes</a>. Choose the subject, “A-level” and the specification code below. Mark every paper with the official mark scheme and read the examiner’s report for the questions you dropped marks on.</p>
+<div class="res" id="res"></div>
+</div></section>
+
+<section class="band" id="method"><div class="wrap">
+<h2>How to use each one-hour session</h2>
+<ol class="steps">
+<li><b>10 min</b>Write out the key equations, definitions and mechanisms from memory.</li>
+<li><b>10 min</b>Check against the slide here or your notes; fix gaps in a different colour.</li>
+<li><b>35 min</b>Exam questions on that topic (PMT topic questions or AQA papers), then mark them.</li>
+<li><b>5 min</b>Add every lost mark to a “fix list” to redo next week.</li>
+</ol>
+<p class="note" style="margin-top:16px">Past paper days: sit the paper timed, in silence, with only the formula booklet or data sheet you get in the exam. Mark it the same day.</p>
+</div></section>
+
+<footer class="band"><div class="wrap">
+<p>Specifications: Mathematics 7357 · Physics 7408 · Chemistry 7405 (all AQA). If your school uses a different exam board for any subject (for example Edexcel or OCR for Maths), the topics are very similar, but use that board’s past papers.</p>
+</div></footer>
+
+<script>
+{
+const SUB={ma:'Maths',ph:'Physics',ch:'Chemistry',pp:'Past paper'};
+const COL={ma:'var(--ma)',ph:'var(--ph)',ch:'var(--ch)',pp:'var(--pp)'};
+const T=['9:30','11:15','14:00'];
+const PLAN=[
+[2026,11,19,'',[['ma','Pure: algebra and functions, partial fractions','ma',1],['ph','Particles and radiation, photoelectric effect','ph',1],['ch','Atomic structure and amount of substance','ch',1]]],
+[2026,11,20,'',[['ch','Energetics and kinetics','ch',2],['ma','Trigonometry: identities and R-formula','ma',2],['ph','Waves: stationary waves, diffraction, refraction','ph',2]]],
+[2026,11,21,'',[['ph','Mechanics and materials','ph',3],['ma','Differentiation','ma',3],['ch','Equilibria: Kc and Kp','ch',3]]],
+[2026,11,22,'',[['ma','Integration','ma',4],['ch','Bonding, shapes and periodicity','ch',2],['ph','Electricity: emf, internal resistance, potential dividers','ph',4]]],
+[2026,11,23,'',[['ch','Organic 1: alkenes, halogenoalkanes, alcohols','ch',7],['ph','Circular motion and SHM','ph',5],['ma','Statistics: binomial and hypothesis testing','ma',7]]],
+[2026,11,24,'Half day',[['ma','Exponentials, logs, sequences and series','ma',5],['ph','Required practicals review','ph',0]]],
+[2026,11,25,'Christmas Day — rest',[]],
+[2026,11,26,'Boxing Day — rest',[]],
+[2026,11,27,'',[['ph','Thermal physics and ideal gases','ph',6],['ma','Mechanics: kinematics, forces, projectiles','ma',6],['ch','Thermodynamics: Born–Haber, entropy, ΔG','ch',4]]],
+[2026,11,28,'',[['ch','Rate equations and electrode potentials','ch',4],['ma','Vectors and parametric equations','ma',3],['ph','Gravitational and electric fields','ph',6]]],
+[2026,11,29,'',[['ma','Normal distribution','ma',7],['ph','Capacitors, magnetic fields, induction','ph',6],['ch','Acids, bases and buffers','ch',5]]],
+[2026,11,30,'',[['ch','Inorganic: groups 2 and 7, transition metals','ch',6],['ma','Differential equations and numerical methods','ma',4],['ph','Nuclear physics','ph',7]]],
+[2026,11,31,'Half day',[['pp','Maths Paper 1 (pure), timed 2 hours','ma',0],['ch','Organic 2: carbonyls, aromatics, NMR, synthesis','ch',7]]],
+[2027,0,1,'New Year\'s Day — rest',[]],
+[2027,0,2,'Past paper day',[['pp','Physics Paper 1, timed 2 hours','ph',0],['pp','Mark it, then redo every lost mark','ph',0],['pp','Chemistry Paper 1: first hour, timed, then mark','ch',0]]],
+[2027,0,3,'',[['pp','Maths Paper 2: first hour, timed, then mark','ma',0],['ch','Paper 3 practical and data questions','ch',0],['ph','Fix list from Paper 1, then plan January','ph',0]]]
+];
+const JAN=[['Monday','Maths: pure topic on your fix list','Physics: one topic of exam questions','Mixed maths'],['Tuesday','Chemistry: organic','Maths: statistics or mechanics','Required practical'],['Wednesday','Physics: Year 2 topic','Chemistry: physical','Mixed maths'],['Thursday','Maths: pure','Chemistry: inorganic','Required practical'],['Friday','Fix-list questions from the week','Light review: definitions and equations','Mixed maths'],['Saturday','Full past paper (rotate subjects), timed 2 hours','Mark it with the AQA mark scheme','—'],['Sunday','Rest, or catch up on anything missed','Plan next week','—']];
+
+const SL={
+ma:[
+['How A-level Maths is examined',['3 papers, 2 hours each, 100 marks each','Paper 1: pure maths','Paper 2: pure and mechanics','Paper 3: pure and statistics','You get a formulae booklet and must use the large data set for statistics'],'Which paper includes statistics?','Paper 3.'],
+['Proof and algebra',['Proof by deduction, exhaustion and contradiction','Classic contradiction proofs: √2 is irrational; there are infinitely many primes','Partial fractions, including repeated factors','Functions: domain, range, inverse, composite, modulus graphs'],'Which method proves that √2 is irrational?','Proof by contradiction.'],
+['Trigonometry (Year 2 for most of it)',['sin²θ + cos²θ = 1 and 1 + tan²θ = sec²θ','sin 2A = 2 sin A cos A; cos 2A = cos²A − sin²A','a sin x + b cos x = R sin(x + α), R = √(a² + b²)','Small angles (radians): sin θ ≈ θ, cos θ ≈ 1 − θ²/2'],'Write 3 sin x + 4 cos x in the form R sin(x + α).','R = 5, tan α = 4/3, so α ≈ 0.927 rad (53.1°).'],
+['Differentiation',['Chain, product and quotient rules','d/dx(eˣ) = eˣ, d/dx(ln x) = 1/x, d/dx(sin x) = cos x','Implicit and parametric differentiation','Stationary points: use the second derivative to classify'],'Differentiate x² eˣ.','Product rule: 2x eˣ + x² eˣ = x eˣ(x + 2).'],
+['Integration',['Integration by substitution and by parts: ∫u dv = uv − ∫v du','Use partial fractions for rational functions','Areas between curves; the trapezium rule','Separable differential equations: separate, integrate, use the initial condition'],'Find ∫ x eˣ dx.','By parts: x eˣ − eˣ + c.'],
+['Exponentials, logs and series',['Laws of logs; solve aˣ = b by taking logs','y = abˣ becomes linear when you plot log y against x','Binomial expansion of (1 + x)ⁿ for any n, valid for |x| < 1','Geometric series: S∞ = a / (1 − r), only when |r| < 1'],'Find the sum to infinity of 8 + 4 + 2 + …','a = 8, r = ½, so S∞ = 8 / (1 − ½) = 16.'],
+['Mechanics',['suvat only for constant acceleration; otherwise differentiate or integrate','F = ma for each particle in connected systems','Projectiles: horizontal velocity is constant; vertical has a = −g','Moments and friction: F ≤ μR, F = μR when limiting'],'A ball is thrown horizontally at 10 m/s from 20 m up (g = 9.8). How long until it lands?','20 = ½ × 9.8 × t², so t ≈ 2.02 s.'],
+['Statistics',['Binomial X ~ B(n, p): fixed trials, two outcomes, constant p, independent','Normal X ~ N(μ, σ²): standardise with Z = (X − μ)/σ','Hypothesis tests: state H₀ and H₁, significance level, critical region, conclusion in context','Correlation test using the PMCC'],'X ~ N(50, 4²). Find P(X > 58).','Z = (58 − 50)/4 = 2, so P ≈ 0.0228.']],
+ph:[
+['How A-level Physics is examined',['Paper 1 (2h, 85 marks): sections 1–5 and periodic motion','Paper 2 (2h, 85 marks): thermal, fields, nuclear, with earlier content assumed','Paper 3 (2h, 80 marks): practical skills and data analysis, plus your option','Learn the 12 required practicals — they are examined on every paper'],'Which paper includes your option topic?','Paper 3 (Section B).'],
+['Particles and radiation',['Proton = uud, neutron = udd','Conserve charge, baryon number and lepton number in interactions','Photoelectric effect: hf = φ + Eₖ(max)','Energy levels: photon energy = difference between levels'],'What is the quark composition of a proton?','uud.'],
+['Waves',['v = fλ; first harmonic on a string: L = λ/2','Young’s double slit: w = λD/s','Diffraction grating: d sin θ = nλ','Refraction: n = c/cₛ; critical angle sin θc = n₂/n₁'],'A grating has 300 lines per mm. Light of 600 nm. What is the first-order angle?','d = 3.33 × 10⁻⁶ m, sin θ = 0.18, so θ ≈ 10.4°.'],
+['Mechanics and materials',['Momentum is conserved; impulse = FΔt = change in momentum','Work = Fs cos θ; power = Fv','Young modulus E = stress/strain = FL/(AΔL)','Moments: sum clockwise = sum anticlockwise in equilibrium'],'What are the units of the Young modulus?','Pa (N m⁻²).'],
+['Electricity',['Resistivity ρ = RA/L','ε = I(R + r); terminal pd V = ε − Ir','Potential dividers with LDRs and thermistors','Kirchhoff: current is conserved at junctions; emfs = pds round a loop'],'A cell has emf 6.0 V and internal resistance 0.5 Ω, with a current of 2.0 A. What is the terminal pd?','V = 6.0 − 2.0 × 0.5 = 5.0 V.'],
+['Circular motion and SHM (Year 2)',['ω = v/r; a = v²/r = ω²r; F = mv²/r','SHM: a = −ω²x; x = A cos ωt','Mass–spring T = 2π√(m/k); pendulum T = 2π√(l/g)','Resonance and damping'],'What is the period of a 1.0 m pendulum?','T = 2π√(1.0/9.81) ≈ 2.0 s.'],
+['Thermal physics and fields (Year 2)',['pV = nRT = NkT; mean KE = 3/2 kT','Gravitational F = GMm/r²; electric F = Q₁Q₂/(4πε₀r²)','Capacitors: Q = CV; discharge Q = Q₀e^(−t/RC)','Induction: ε = N ΔΦ/Δt; Lenz’s law gives the direction'],'What is the time constant of a 100 μF capacitor with a 10 kΩ resistor?','RC = 100 × 10⁻⁶ × 10 × 10³ = 1.0 s.'],
+['Nuclear physics (Year 2)',['Activity A = λN; N = N₀e^(−λt); T½ = ln 2 / λ','Gamma intensity follows the inverse square law','Nuclear radius R = R₀A^(1/3)','Binding energy per nucleon; E = mc² for fission and fusion'],'The decay constant is 0.010 s⁻¹. What is the half-life?','T½ = 0.693 / 0.010 ≈ 69 s.']],
+ch:[
+['How A-level Chemistry is examined',['Paper 1 (2h, 105 marks): physical and inorganic','Paper 2 (2h, 105 marks): physical and organic','Paper 3 (2h, 90 marks): any content, plus practical skills','Use the AQA data booklet in every paper'],'Which paper covers physical and organic chemistry?','Paper 2.'],
+['Atomic structure and amount of substance',['Time-of-flight mass spectrometry; relative atomic mass from isotope data','Ionisation energy trends across periods and down groups','n = m/Mr; n = cV; pV = nRT in SI units (Pa, m³, K)','Percentage yield and atom economy'],'How many moles of gas are in 0.024 m³ at 100 kPa and 289 K?','n = pV/RT = (100 000 × 0.024)/(8.31 × 289) ≈ 1.00 mol.'],
+['Bonding and energetics',['Ionic, covalent and metallic bonding; electronegativity and polarity','Shapes by electron-pair repulsion: NH₃ pyramidal 107°, H₂O bent 104.5°','Hess’s law; ΔH from bond enthalpies = bonds broken − bonds made','Calorimetry: q = mcΔT'],'What is the shape and bond angle of NH₃?','Pyramidal, 107°.'],
+['Kinetics and equilibria',['Maxwell–Boltzmann distribution; catalysts lower the activation energy','Le Chatelier’s principle','Kc from equilibrium concentrations; Kp from partial pressures (Year 2)','Only temperature changes the value of the equilibrium constant'],'What is the only factor that changes the value of Kc?','Temperature.'],
+['Thermodynamics and rate equations (Year 2)',['Born–Haber cycles for lattice enthalpy','ΔG = ΔH − TΔS; feasible when ΔG ≤ 0','Rate = k[A]ᵐ[B]ⁿ; orders from experiments, not the equation','Arrhenius: k = Ae^(−Ea/RT)'],'ΔH = +50 kJ mol⁻¹ and ΔS = +200 J K⁻¹ mol⁻¹. Above what temperature is it feasible?','T = ΔH/ΔS = 50 000 / 200 = 250 K.'],
+['Acids, bases and electrochemistry',['pH = −log[H⁺]','Kw = [H⁺][OH⁻] = 1.0 × 10⁻¹⁴ mol² dm⁻⁶ at 298 K','Weak acids: Ka = [H⁺][A⁻]/[HA]; buffers','E°cell = E°(more positive) − E°(less positive)'],'What is the pH of 0.010 mol dm⁻³ HCl?','pH = −log(0.010) = 2.00.'],
+['Inorganic chemistry',['Group 2 trends: reactivity, solubility of hydroxides and sulfates','Group 7: halide ions with concentrated sulfuric acid; silver nitrate tests','Period 3 oxides and their acid–base nature','Transition metals: variable oxidation states, complexes, colour, catalysis'],'What colour precipitate do chloride ions give with acidified silver nitrate?','White (AgCl), which dissolves in dilute ammonia.'],
+['Organic chemistry',['Mechanisms: free-radical substitution, nucleophilic substitution, elimination, electrophilic addition','Year 2: nucleophilic addition, electrophilic substitution, acylation','Optical isomers; condensation polymers; amino acids','Analysis: IR (broad O–H, C=O near 1700 cm⁻¹), mass spec, ¹H and ¹³C NMR'],'Name the mechanism when HBr reacts with propene, and the major product.','Electrophilic addition; the major product is 2-bromopropane.']]
+};
+const RES=[
+['ma','Mathematics · 7357',[['Physics & Maths Tutor','https://www.physicsandmathstutor.com/a-level-maths-papers/','past papers and topic questions'],['ExamSolutions','https://www.examsolutions.net/','video lessons and worked exam questions'],['TLMaths','https://www.tlmaths.com/','short videos for every topic'],['MadAsMaths','https://www.madasmaths.com/','practice booklets with answers'],['Dr Frost Maths','https://www.drfrost.org/','practice with instant marking']]],
+['ph','Physics · 7408',[['Physics & Maths Tutor','https://www.physicsandmathstutor.com/','AQA questions by topic with mark schemes'],['Isaac Science','https://isaacscience.org/','free problem-solving practice'],['Save My Exams','https://www.savemyexams.com/a-level/','revision notes by exam board (some free)'],['AQA Physics 7408','https://www.aqa.org.uk/subjects/physics/a-level/physics-7408','specification and required practicals']]],
+['ch','Chemistry · 7405',[['Chemrevise','https://chemrevise.org/','free revision guides matched to AQA'],['Chemguide','https://www.chemguide.co.uk/','clear explanations of every topic and mechanism'],['Physics & Maths Tutor','https://www.physicsandmathstutor.com/','AQA questions by topic with mark schemes'],['AQA Chemistry 7405','https://www.aqa.org.uk/subjects/chemistry/a-level/chemistry-7405','specification and data booklet']]]
+];
+
+const K='alevel-xmas-2026';let done={};
+try{done=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(done))}catch(e){}};
+const now=new Date();const todayKey=now.getFullYear()+'-'+now.getMonth()+'-'+now.getDate();
+let total=0;
+document.getElementById('days').innerHTML=PLAN.map(([y,m,d,note,ss])=>{
+ const dt=new Date(y,m,d);const id=y+'-'+m+'-'+d;
+ const name=dt.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'});
+ total+=ss.length;
+ const rows=ss.map(([s,t,ls,li],i)=>{const k=id+'-'+i;return `<div class="s${done[k]?' done':''}"><input type="checkbox" id="c${k}" data-k="${k}"${done[k]?' checked':''}><label for="c${k}"><span class="t">${T[i]}</span> <span class="chip" style="background:${COL[s]}">${SUB[s]}</span><br>${t}</label><button class="link" data-s="${ls}" data-i="${li}">Open ${SUB[ls]} slides</button></div>`}).join('');
+ return `<div class="day${ss.length?'':' off'}${id===todayKey?' now':''}"><h3>${name}<small>${note}</small></h3>${rows||'<p class="note" style="margin:0">Enjoy the day — no revision.</p>'}</div>`;
+}).join('');
+const prog=()=>{const n=Object.values(done).filter(Boolean).length;document.getElementById('pbar').style.width=(n/total*100)+'%';document.getElementById('ptxt').textContent=`${n} of ${total} sessions done`};
+prog();
+document.getElementById('days').addEventListener('change',e=>{const k=e.target.dataset.k;if(!k)return;done[k]=e.target.checked;e.target.parentElement.classList.toggle('done',e.target.checked);save();prog()});
+document.getElementById('jan').innerHTML=JAN.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('');
+
+const tabs=document.getElementById('tabs'),deck=document.getElementById('deck'),pos=document.getElementById('pos');
+const ORDER=['ma','ph','ch'];
+tabs.innerHTML=ORDER.map(s=>`<button role="tab" data-t="${s}" style="--c:${COL[s]}" aria-selected="${s==='ma'}">${SUB[s]}</button>`).join('');
+const idx=()=>Math.round(deck.scrollLeft/(deck.clientWidth+14));
+const go=(i,smooth=true)=>{const n=deck.children.length;i=Math.max(0,Math.min(n-1,i));const el=deck.children[i];if(el)deck.scrollTo({left:el.offsetLeft-deck.offsetLeft,behavior:smooth?'smooth':'auto'});pos.textContent=`Slide ${i+1} of ${n}`};
+const show=(s,i=0)=>{
+ for(const b of tabs.children)b.setAttribute('aria-selected',b.dataset.t===s);
+ const list=SL[s];
+ deck.innerHTML=list.map(([h,pts,q,a],j)=>`<article class="slide" style="--c:${COL[s]}"><div class="n">${SUB[s]} · slide ${j+1} of ${list.length}</div><h3>${h}</h3><ul>${pts.map(p=>`<li>${p}</li>`).join('')}</ul><div class="q"><b>Check yourself:</b> ${q}<br><button data-a>Show answer</button><div class="a" hidden>${a}</div></div></article>`).join('');
+ deck.scrollLeft=0;go(i,false);
+};
+deck.addEventListener('scroll',()=>{pos.textContent=`Slide ${idx()+1} of ${deck.children.length}`});
+tabs.addEventListener('click',e=>{const t=e.target.closest('[data-t]');if(t)show(t.dataset.t)});
+document.getElementById('prev').onclick=()=>go(idx()-1);
+document.getElementById('next').onclick=()=>go(idx()+1);
+deck.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(idx()+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(idx()-1)}});
+deck.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const a=b.nextElementSibling;a.hidden=!a.hidden;b.textContent=a.hidden?'Show answer':'Hide answer'});
+document.getElementById('days').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b)return;document.getElementById('slides').scrollIntoView({behavior:'smooth'});show(b.dataset.s,+b.dataset.i)});
+show('ma');
+document.getElementById('out').addEventListener('click',()=>{try{sessionStorage.removeItem('alevel-auth')}catch(e){}});
+document.getElementById('res').innerHTML=RES.map(([s,h,links])=>`<div style="--c:${COL[s]}"><h3>${h}</h3><a href="https://www.aqa.org.uk/find-past-papers-and-mark-schemes">AQA past papers and mark schemes</a><ul>${links.map(([n,u,d])=>`<li><a href="${u}">${n}</a><small>${d}</small></li>`).join('')}</ul></div>`).join('');
+}
+</script>
+</body>
+</html>
